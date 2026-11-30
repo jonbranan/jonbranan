@@ -19,13 +19,15 @@ name: readme
 # This same file also sits in the Gitea repo, where Gitea Actions would pick it
 # up; the `github.repository` guard keeps it from running there.
 #
-# Cron is UTC: 10:23 UTC = 04:23 CST. Deliberately off the top of the hour -
-# GitHub drops queued schedule jobs at peak load, and the start of every hour
-# is peak (docs: "Events that trigger workflows" -> schedule).
+# Cron is UTC, every 6 hours: 00/06/12/18:23 UTC = 18:23/00:23/06:23/12:23 CST.
+# Deliberately off the top of the hour - GitHub drops queued schedule jobs at
+# peak load, and the start of every hour is peak (docs: "Events that trigger
+# workflows" -> schedule). The 23-minute offset also keeps this run behind the
+# Gitea run it clones the generator from.
 
 on:
   schedule:
-    - cron: "23 10 * * *"
+    - cron: "23 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
