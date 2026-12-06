@@ -15,32 +15,32 @@
 
 <!-- working-on:start -->
 - [**qbit-maid**](https://git.jonb.io/jblu/qbit-maid) — Qbittorrent cleaner that deletes torrents based on age, categories, domains and tags. · `v3.0.0`
-- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 2d ago
+- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 3d ago
 - [**seafile-backup**](https://git.jonb.io/jblu/seafile-backup) — backup seafile data and mariadb database
 <!-- working-on:end -->
 
 ## Recent activity
 
 <!-- activity:start -->
-- [fix: three typos in the qbit-maid post](https://git.jonb.io/jblu/jonbio/commit/f52ea6d21e318125c98a57149641f7b9a0bd776f) — jonbio · 2d ago
-- [ci: add Vale prose linting for blog posts](https://git.jonb.io/jblu/jonbio/commit/b2a70125fc25ee75fcdc13612a80d35ff83bf16c) — jonbio · 2d ago
-- [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 10d ago
+- [fix: three typos in the qbit-maid post](https://git.jonb.io/jblu/jonbio/commit/f52ea6d21e318125c98a57149641f7b9a0bd776f) — jonbio · 3d ago
+- [ci: add Vale prose linting for blog posts](https://git.jonb.io/jblu/jonbio/commit/b2a70125fc25ee75fcdc13612a80d35ff83bf16c) — jonbio · 3d ago
+- [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 11d ago
 <!-- activity:end -->
 
 ## Recent pull requests
 
 <!-- prs:start -->
-- [fix: three typos in the qbit-maid post](https://git.jonb.io/jblu/jonbio/pulls/17) — jonbio · 2d ago
-- [ci: add Vale prose linting for blog posts](https://git.jonb.io/jblu/jonbio/pulls/16) — jonbio · 2d ago
-- [chore(projects): drop crane and apprise-client cards](https://git.jonb.io/jblu/jonbio/pulls/15) — jonbio · 9d ago
+- [fix: three typos in the qbit-maid post](https://git.jonb.io/jblu/jonbio/pulls/17) — jonbio · 3d ago
+- [ci: add Vale prose linting for blog posts](https://git.jonb.io/jblu/jonbio/pulls/16) — jonbio · 3d ago
+- [chore(projects): drop crane and apprise-client cards](https://git.jonb.io/jblu/jonbio/pulls/15) — jonbio · 10d ago
 <!-- prs:end -->
 
 ## Recently completed
 
 <!-- completed:start -->
-- Bind tinyauth off core:3000 · 3d ago
-- Implement lldap groups + tinyauth deny-by-default ACLs · 3d ago
-- Decide on ECC corrected-error alert cron for cygnus · 3d ago
+- Bind tinyauth off core:3000 · 4d ago
+- Implement lldap groups + tinyauth deny-by-default ACLs · 4d ago
+- Decide on ECC corrected-error alert cron for cygnus · 4d ago
 <!-- completed:end -->
 
 <sub>regenerated daily by [tools/gen_readme.py](https://git.jonb.io/jblu/.profile)</sub>
