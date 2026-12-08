@@ -15,24 +15,24 @@
 
 <!-- working-on:start -->
 - [**qbit-maid**](https://git.jonb.io/jblu/qbit-maid) — Qbittorrent cleaner that deletes torrents based on age, categories, domains and tags. · `v3.0.0`
-- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 4d ago
+- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 5h ago
 - [**seafile-backup**](https://git.jonb.io/jblu/seafile-backup) — backup seafile data and mariadb database
 <!-- working-on:end -->
 
 ## Recent activity
 
 <!-- activity:start -->
-- [fix: three typos in the qbit-maid post](https://git.jonb.io/jblu/jonbio/commit/f52ea6d21e318125c98a57149641f7b9a0bd776f) — jonbio · 4d ago
-- [ci: add Vale prose linting for blog posts](https://git.jonb.io/jblu/jonbio/commit/b2a70125fc25ee75fcdc13612a80d35ff83bf16c) — jonbio · 4d ago
+- [fix(lockfile): rename the workspace entry for the new package n…](https://git.jonb.io/jblu/jonbio/commit/a79841000310f6c2596320cb26b2f6c6f6afd99d) — jonbio · 5h ago
+- [chore: drop upstream faq, rename package, add the missing logo](https://git.jonb.io/jblu/jonbio/commit/d1030331d8b93ba349bdcc34b99493f98245c65f) — jonbio · 5h ago
 - [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 12d ago
 <!-- activity:end -->
 
 ## Recent pull requests
 
 <!-- prs:start -->
-- [fix: three typos in the qbit-maid post](https://git.jonb.io/jblu/jonbio/pulls/17) — jonbio · 4d ago
-- [ci: add Vale prose linting for blog posts](https://git.jonb.io/jblu/jonbio/pulls/16) — jonbio · 4d ago
-- [chore(projects): drop crane and apprise-client cards](https://git.jonb.io/jblu/jonbio/pulls/15) — jonbio · 11d ago
+- [fix(lockfile): rename the workspace entry for the new package n…](https://git.jonb.io/jblu/jonbio/pulls/22) — jonbio · 5h ago
+- [chore: drop upstream faq, rename package, add the missing logo](https://git.jonb.io/jblu/jonbio/pulls/21) — jonbio · 5h ago
+- [docs: rewrite README for jonb.io](https://git.jonb.io/jblu/jonbio/pulls/20) — jonbio · 5h ago
 <!-- prs:end -->
 
 ## Recently completed
