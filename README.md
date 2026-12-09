@@ -15,32 +15,32 @@
 
 <!-- working-on:start -->
 - [**qbit-maid**](https://git.jonb.io/jblu/qbit-maid) — Qbittorrent cleaner that deletes torrents based on age, categories, domains and tags. · `v3.0.0`
-- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 22h ago
+- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 15h ago
 - [**seafile-backup**](https://git.jonb.io/jblu/seafile-backup) — backup seafile data and mariadb database
 <!-- working-on:end -->
 
 ## Recent activity
 
 <!-- activity:start -->
-- [fix(lockfile): rename the workspace entry for the new package n…](https://git.jonb.io/jblu/jonbio/commit/a79841000310f6c2596320cb26b2f6c6f6afd99d) — jonbio · 22h ago
-- [chore: drop upstream faq, rename package, add the missing logo](https://git.jonb.io/jblu/jonbio/commit/d1030331d8b93ba349bdcc34b99493f98245c65f) — jonbio · 22h ago
-- [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 13d ago
+- [fix(recipes): compact the printed recipe onto one page](https://git.jonb.io/jblu/jonbio/commit/1a16c4177c7ea72a122ed4311dfaa936c0620f58) — jonbio · 15h ago
+- [feat(recipes): ingredient scaling, share row and printer-friend…](https://git.jonb.io/jblu/jonbio/commit/b7c52fc12fa3b26e775914498ee19cbc39689861) — jonbio · 15h ago
+- [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 14d ago
 <!-- activity:end -->
 
 ## Recent pull requests
 
 <!-- prs:start -->
-- [fix(lockfile): rename the workspace entry for the new package n…](https://git.jonb.io/jblu/jonbio/pulls/22) — jonbio · 22h ago
-- [chore: drop upstream faq, rename package, add the missing logo](https://git.jonb.io/jblu/jonbio/pulls/21) — jonbio · 22h ago
-- [docs: rewrite README for jonb.io](https://git.jonb.io/jblu/jonbio/pulls/20) — jonbio · 22h ago
+- [fix(recipes): compact the printed recipe onto one page](https://git.jonb.io/jblu/jonbio/pulls/24) — jonbio · 15h ago
+- [feat(recipes): ingredient scaling, share row and printer-friend…](https://git.jonb.io/jblu/jonbio/pulls/23) — jonbio · 15h ago
+- [fix(lockfile): rename the workspace entry for the new package n…](https://git.jonb.io/jblu/jonbio/pulls/22) — jonbio · 1d ago
 <!-- prs:end -->
 
 ## Recently completed
 
 <!-- completed:start -->
-- Bind tinyauth off core:3000 · 6d ago
-- Implement lldap groups + tinyauth deny-by-default ACLs · 6d ago
-- Decide on ECC corrected-error alert cron for cygnus · 6d ago
+- Bind tinyauth off core:3000 · 7d ago
+- Implement lldap groups + tinyauth deny-by-default ACLs · 7d ago
+- Decide on ECC corrected-error alert cron for cygnus · 7d ago
 <!-- completed:end -->
 
 <sub>regenerated daily by [tools/gen_readme.py](https://git.jonb.io/jblu/.profile)</sub>
