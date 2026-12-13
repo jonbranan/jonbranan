@@ -6,7 +6,7 @@
 <!-- terminal:end -->
 
 <!-- status:start -->
-<span style="color:#f59e0b">◐</span> 79/80 services up · <span style="color:#7c8798">refreshed daily</span>
+<span style="color:#22c55e">●</span> 80/80 services up · <span style="color:#7c8798">refreshed daily</span>
 <!-- status:end -->
 
 [LinkedIn](https://www.linkedin.com/in/jonathanbranan/) · [GitHub](https://github.com/jonbranan) · [Résumé](https://s3.jonb.io/cdn/author/Resume.pdf) · [git.jonb.io](https://git.jonb.io/jblu) · [up.jonb.io](https://up.jonb.io)
@@ -24,7 +24,7 @@
 <!-- activity:start -->
 - [feat(dev): show broken frontmatter in the browser, and document…](https://git.jonb.io/jblu/jonbio/commit/1b14869cf3033cddd3ba712b4e18947e3299cd3a) — jonbio · 1d ago
 - [fix(dev): allow 127.0.0.1 and LAN hosts to use the HMR socket](https://git.jonb.io/jblu/jonbio/commit/9b9bd0f58ac3dca6413901dc9361ce01ece5d090) — jonbio · 1d ago
-- [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 17d ago
+- [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 18d ago
 <!-- activity:end -->
 
 ## Recent pull requests
@@ -38,7 +38,7 @@
 ## Recently completed
 
 <!-- completed:start -->
-- Update Komodo on all nodes · 3d ago
+- Update Komodo on all nodes · 4d ago
 - Bind tinyauth off core:3000 · 11d ago
 - Implement lldap groups + tinyauth deny-by-default ACLs · 11d ago
 <!-- completed:end -->
