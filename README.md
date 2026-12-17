@@ -15,32 +15,32 @@
 
 <!-- working-on:start -->
 - [**qbit-maid**](https://git.jonb.io/jblu/qbit-maid) — Qbittorrent cleaner that deletes torrents based on age, categories, domains and tags. · `v3.0.0`
-- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 15m ago
+- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 7h ago
 - [**seafile-backup**](https://git.jonb.io/jblu/seafile-backup) — backup seafile data and mariadb database
 <!-- working-on:end -->
 
 ## Recent activity
 
 <!-- activity:start -->
-- [feat(theme): OLED black dark mode](https://git.jonb.io/jblu/jonbio/commit/3b98e152f04836eba3607624c386c080f308af28) — jonbio · 15m ago
-- [fix(css): lift dark-mode list bullets to #7a8471](https://git.jonb.io/jblu/jonbio/commit/49f4aa98c215d0fa134c992ee46dd69d6641c785) — jonbio · 21h ago
+- [docs(readme): table of every MDX component with its use case](https://git.jonb.io/jblu/jonbio/commit/e900689ab9e4b71f126419c6a08acd499033a841) — jonbio · 7h ago
+- [feat(theme): add OLED as a third theme alongside light and dark](https://git.jonb.io/jblu/jonbio/commit/2300fb2c5ff389f90fce0e87129f64d9821dde02) — jonbio · 7h ago
 - [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 21d ago
 <!-- activity:end -->
 
 ## Recent pull requests
 
 <!-- prs:start -->
-- [feat(theme): OLED black dark mode](https://git.jonb.io/jblu/jonbio/pulls/66) — jonbio · 15m ago
-- [chore(deps): lock file maintenance](https://git.jonb.io/jblu/jonbio/pulls/62) — jonbio · 11h ago
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/61) — jonbio · 11h ago
+- [docs(readme): table of every MDX component with its use case](https://git.jonb.io/jblu/jonbio/pulls/68) — jonbio · 7h ago
+- [feat(theme): add OLED as a third theme alongside light and dark](https://git.jonb.io/jblu/jonbio/pulls/67) — jonbio · 7h ago
+- [feat(theme): OLED black dark mode](https://git.jonb.io/jblu/jonbio/pulls/66) — jonbio · 7h ago
 <!-- prs:end -->
 
 ## Recently completed
 
 <!-- completed:start -->
 - Update Komodo on all nodes · 7d ago
-- Bind tinyauth off core:3000 · 14d ago
-- Implement lldap groups + tinyauth deny-by-default ACLs · 14d ago
+- Bind tinyauth off core:3000 · 15d ago
+- Implement lldap groups + tinyauth deny-by-default ACLs · 15d ago
 <!-- completed:end -->
 
 <sub>regenerated daily by [tools/gen_readme.py](https://git.jonb.io/jblu/.profile)</sub>
