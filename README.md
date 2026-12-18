@@ -15,24 +15,24 @@
 
 <!-- working-on:start -->
 - [**qbit-maid**](https://git.jonb.io/jblu/qbit-maid) — Qbittorrent cleaner that deletes torrents based on age, categories, domains and tags. · `v3.0.0`
-- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 9h ago
+- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 16h ago
 - [**seafile-backup**](https://git.jonb.io/jblu/seafile-backup) — backup seafile data and mariadb database
 <!-- working-on:end -->
 
 ## Recent activity
 
 <!-- activity:start -->
-- [docs(readme): document the GistEmbed MDX component](https://git.jonb.io/jblu/jonbio/commit/95ad1e8f8a676ba1ba1fd41137680ca2f59c7e52) — jonbio · 9h ago
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/commit/e485496e9f12e83eb63f24868acad263917332b9) — jonbio · 19h ago
-- [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 22d ago
+- [docs(readme): document the GistEmbed MDX component](https://git.jonb.io/jblu/jonbio/commit/95ad1e8f8a676ba1ba1fd41137680ca2f59c7e52) — jonbio · 17h ago
+- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/commit/e485496e9f12e83eb63f24868acad263917332b9) — jonbio · 1d ago
+- [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 23d ago
 <!-- activity:end -->
 
 ## Recent pull requests
 
 <!-- prs:start -->
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/61) — jonbio · 9h ago
-- [chore(deps): lock file maintenance](https://git.jonb.io/jblu/jonbio/pulls/62) — jonbio · 9h ago
-- [chore(deps): TypeScript 7 CLI with the TS 6.0 compiler API](https://git.jonb.io/jblu/jonbio/pulls/54) — jonbio · 9h ago
+- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/61) — jonbio · 16h ago
+- [chore(deps): lock file maintenance](https://git.jonb.io/jblu/jonbio/pulls/62) — jonbio · 16h ago
+- [chore(deps): TypeScript 7 CLI with the TS 6.0 compiler API](https://git.jonb.io/jblu/jonbio/pulls/54) — jonbio · 16h ago
 <!-- prs:end -->
 
 ## Recently completed
