@@ -23,8 +23,8 @@
 
 <!-- activity:start -->
 - [docs(readme): document the GistEmbed MDX component](https://git.jonb.io/jblu/jonbio/commit/95ad1e8f8a676ba1ba1fd41137680ca2f59c7e52) — jonbio · 1d ago
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/commit/e485496e9f12e83eb63f24868acad263917332b9) — jonbio · 1d ago
-- [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 23d ago
+- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/commit/e485496e9f12e83eb63f24868acad263917332b9) — jonbio · 2d ago
+- [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 24d ago
 <!-- activity:end -->
 
 ## Recent pull requests
