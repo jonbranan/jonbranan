@@ -39,8 +39,8 @@
 
 <!-- completed:start -->
 - Update Komodo on all nodes · 9d ago
-- Bind tinyauth off core:3000 · 16d ago
-- Implement lldap groups + tinyauth deny-by-default ACLs · 16d ago
+- Bind tinyauth off core:3000 · 17d ago
+- Implement lldap groups + tinyauth deny-by-default ACLs · 17d ago
 <!-- completed:end -->
 
 <sub>regenerated daily by [tools/gen_readme.py](https://git.jonb.io/jblu/.profile)</sub>
