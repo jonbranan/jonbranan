@@ -6,7 +6,7 @@
 <!-- terminal:end -->
 
 <!-- status:start -->
-<span style="color:#22c55e">●</span> 80/80 services up · <span style="color:#7c8798">refreshed daily</span>
+<span style="color:#22c55e">●</span> 82/82 services up · <span style="color:#7c8798">refreshed daily</span>
 <!-- status:end -->
 
 [LinkedIn](https://www.linkedin.com/in/jonathanbranan/) · [GitHub](https://github.com/jonbranan) · [Résumé](https://s3.jonb.io/cdn/author/Resume.pdf) · [git.jonb.io](https://git.jonb.io/jblu) · [up.jonb.io](https://up.jonb.io)
@@ -15,14 +15,14 @@
 
 <!-- working-on:start -->
 - [**qbit-maid**](https://git.jonb.io/jblu/qbit-maid) — Qbittorrent cleaner that deletes torrents based on age, categories, domains and tags. · `v3.0.0`
-- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 5h ago
+- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 14h ago
 - [**seafile-backup**](https://git.jonb.io/jblu/seafile-backup) — backup seafile data and mariadb database
 <!-- working-on:end -->
 
 ## Recent activity
 
 <!-- activity:start -->
-- [docs(readme): document the GistEmbed MDX component](https://git.jonb.io/jblu/jonbio/commit/95ad1e8f8a676ba1ba1fd41137680ca2f59c7e52) — jonbio · 3d ago
+- [docs(readme): document the GistEmbed MDX component](https://git.jonb.io/jblu/jonbio/commit/95ad1e8f8a676ba1ba1fd41137680ca2f59c7e52) — jonbio · 4d ago
 - [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/commit/e485496e9f12e83eb63f24868acad263917332b9) — jonbio · 4d ago
 - [chore: 2.1.1](https://git.jonb.io/jblu/seafile-backup/commit/df6284ca2ce5ed0bf5c239b1f2d95c5249cb4001) — seafile-backup · 26d ago
 <!-- activity:end -->
@@ -30,15 +30,15 @@
 ## Recent pull requests
 
 <!-- prs:start -->
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/70) — jonbio · 5h ago
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/61) — jonbio · 3d ago
-- [chore(deps): lock file maintenance](https://git.jonb.io/jblu/jonbio/pulls/62) — jonbio · 3d ago
+- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/70) — jonbio · 14h ago
+- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/61) — jonbio · 4d ago
+- [chore(deps): lock file maintenance](https://git.jonb.io/jblu/jonbio/pulls/62) — jonbio · 4d ago
 <!-- prs:end -->
 
 ## Recently completed
 
 <!-- completed:start -->
-- Update Komodo on all nodes · 11d ago
+- Update Komodo on all nodes · 12d ago
 - Bind tinyauth off core:3000 · 19d ago
 - Implement lldap groups + tinyauth deny-by-default ACLs · 19d ago
 <!-- completed:end -->
