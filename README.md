@@ -22,7 +22,7 @@
 ## Recent activity
 
 <!-- activity:start -->
-- [feat: per-tracker tags, and honour a save tag on first sight](https://git.jonb.io/jblu/qbit-maid/commit/f4837220d4c0f86f3cd141be3a08183926d22e7a) — qbit-maid · 17h ago
+- [feat: per-tracker tags, and honour a save tag on first sight](https://git.jonb.io/jblu/qbit-maid/commit/f4837220d4c0f86f3cd141be3a08183926d22e7a) — qbit-maid · 1d ago
 - [docs(readme): document the GistEmbed MDX component](https://git.jonb.io/jblu/jonbio/commit/95ad1e8f8a676ba1ba1fd41137680ca2f59c7e52) — jonbio · 5d ago
 - [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/commit/e485496e9f12e83eb63f24868acad263917332b9) — jonbio · 5d ago
 <!-- activity:end -->
@@ -30,7 +30,7 @@
 ## Recent pull requests
 
 <!-- prs:start -->
-- [feat: per-tracker tags, and honour a save tag on first sight](https://git.jonb.io/jblu/qbit-maid/pulls/68) — qbit-maid · 17h ago
+- [feat: per-tracker tags, and honour a save tag on first sight](https://git.jonb.io/jblu/qbit-maid/pulls/68) — qbit-maid · 1d ago
 - [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/70) — jonbio · 1d ago
 - [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/61) — jonbio · 5d ago
 <!-- prs:end -->
@@ -39,8 +39,8 @@
 
 <!-- completed:start -->
 - Update Komodo on all nodes · 13d ago
-- Bind tinyauth off core:3000 · 20d ago
-- Implement lldap groups + tinyauth deny-by-default ACLs · 20d ago
+- Bind tinyauth off core:3000 · 21d ago
+- Implement lldap groups + tinyauth deny-by-default ACLs · 21d ago
 <!-- completed:end -->
 
 <sub>regenerated daily by [tools/gen_readme.py](https://git.jonb.io/jblu/.profile)</sub>
