@@ -6,7 +6,7 @@
 <!-- terminal:end -->
 
 <!-- status:start -->
-<span style="color:#f59e0b">◐</span> 81/82 services up · <span style="color:#7c8798">refreshed daily</span>
+<span style="color:#22c55e">●</span> 82/82 services up · <span style="color:#7c8798">refreshed daily</span>
 <!-- status:end -->
 
 [LinkedIn](https://www.linkedin.com/in/jonathanbranan/) · [GitHub](https://github.com/jonbranan) · [Résumé](https://s3.jonb.io/cdn/author/Resume.pdf) · [git.jonb.io](https://git.jonb.io/jblu) · [up.jonb.io](https://up.jonb.io)
@@ -15,7 +15,7 @@
 
 <!-- working-on:start -->
 - [**qbit-maid**](https://git.jonb.io/jblu/qbit-maid) — Qbittorrent cleaner that deletes torrents based on age, categories, domains and tags. · `v3.0.0`
-- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 2d ago
+- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 4h ago
 - [**seafile-backup**](https://git.jonb.io/jblu/seafile-backup) — backup seafile data and mariadb database
 <!-- working-on:end -->
 
@@ -24,14 +24,14 @@
 <!-- activity:start -->
 - [feat: per-tracker tags, and honour a save tag on first sight](https://git.jonb.io/jblu/qbit-maid/commit/f4837220d4c0f86f3cd141be3a08183926d22e7a) — qbit-maid · 2d ago
 - [docs(readme): document the GistEmbed MDX component](https://git.jonb.io/jblu/jonbio/commit/95ad1e8f8a676ba1ba1fd41137680ca2f59c7e52) — jonbio · 6d ago
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/commit/e485496e9f12e83eb63f24868acad263917332b9) — jonbio · 6d ago
+- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/commit/e485496e9f12e83eb63f24868acad263917332b9) — jonbio · 7d ago
 <!-- activity:end -->
 
 ## Recent pull requests
 
 <!-- prs:start -->
+- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/70) — jonbio · 4h ago
 - [feat: per-tracker tags, and honour a save tag on first sight](https://git.jonb.io/jblu/qbit-maid/pulls/68) — qbit-maid · 2d ago
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/70) — jonbio · 2d ago
 - [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/61) — jonbio · 6d ago
 <!-- prs:end -->
 
