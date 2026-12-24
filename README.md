@@ -15,7 +15,7 @@
 
 <!-- working-on:start -->
 - [**qbit-maid**](https://git.jonb.io/jblu/qbit-maid) — Qbittorrent cleaner that deletes torrents based on age, categories, domains and tags. · `v3.0.0`
-- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 4h ago
+- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 13h ago
 - [**seafile-backup**](https://git.jonb.io/jblu/seafile-backup) — backup seafile data and mariadb database
 <!-- working-on:end -->
 
@@ -23,22 +23,22 @@
 
 <!-- activity:start -->
 - [feat: per-tracker tags, and honour a save tag on first sight](https://git.jonb.io/jblu/qbit-maid/commit/f4837220d4c0f86f3cd141be3a08183926d22e7a) — qbit-maid · 2d ago
-- [docs(readme): document the GistEmbed MDX component](https://git.jonb.io/jblu/jonbio/commit/95ad1e8f8a676ba1ba1fd41137680ca2f59c7e52) — jonbio · 6d ago
+- [docs(readme): document the GistEmbed MDX component](https://git.jonb.io/jblu/jonbio/commit/95ad1e8f8a676ba1ba1fd41137680ca2f59c7e52) — jonbio · 7d ago
 - [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/commit/e485496e9f12e83eb63f24868acad263917332b9) — jonbio · 7d ago
 <!-- activity:end -->
 
 ## Recent pull requests
 
 <!-- prs:start -->
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/70) — jonbio · 4h ago
+- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/70) — jonbio · 13h ago
 - [feat: per-tracker tags, and honour a save tag on first sight](https://git.jonb.io/jblu/qbit-maid/pulls/68) — qbit-maid · 2d ago
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/61) — jonbio · 6d ago
+- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/61) — jonbio · 7d ago
 <!-- prs:end -->
 
 ## Recently completed
 
 <!-- completed:start -->
-- Update Komodo on all nodes · 14d ago
+- Update Komodo on all nodes · 15d ago
 - Bind tinyauth off core:3000 · 22d ago
 - Implement lldap groups + tinyauth deny-by-default ACLs · 22d ago
 <!-- completed:end -->
