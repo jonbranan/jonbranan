@@ -6,7 +6,7 @@
 <!-- terminal:end -->
 
 <!-- status:start -->
-<span style="color:#f59e0b">◐</span> 82/83 services up · <span style="color:#7c8798">refreshed daily</span>
+<span style="color:#f59e0b">◐</span> 80/83 services up · <span style="color:#7c8798">refreshed daily</span>
 <!-- status:end -->
 
 [LinkedIn](https://www.linkedin.com/in/jonathanbranan/) · [GitHub](https://github.com/jonbranan) · [Résumé](https://s3.jonb.io/cdn/author/Resume.pdf) · [git.jonb.io](https://git.jonb.io/jblu) · [up.jonb.io](https://up.jonb.io)
@@ -24,22 +24,22 @@
 <!-- activity:start -->
 - [fix(recipes): add the Discuss on X / View on Gitea links row](https://git.jonb.io/jblu/jonbio/commit/250652bd419ff01f0bfa08b74a6918b86c61ca0f) — jonbio · 1d ago
 - [fix(layout): update link text from "Discuss on Twitter" to "Dis…](https://git.jonb.io/jblu/jonbio/commit/a108ee2807e29a531837f4d8a0b296c83a49b886) — jonbio · 1d ago
-- [test(tools): allow /tools in the nav route contract](https://git.jonb.io/jblu/jonbio/commit/ef684a00dd99993b30b51435fe49dc6dec872846) — jonbio · 1d ago
+- [test(tools): allow /tools in the nav route contract](https://git.jonb.io/jblu/jonbio/commit/ef684a00dd99993b30b51435fe49dc6dec872846) — jonbio · 2d ago
 <!-- activity:end -->
 
 ## Recent pull requests
 
 <!-- prs:start -->
 - [fix(recipes): add the Discuss on X / View on Gitea links row](https://git.jonb.io/jblu/jonbio/pulls/72) — jonbio · 1d ago
-- [feat(tools): add /tools section with attendance calculator](https://git.jonb.io/jblu/jonbio/pulls/71) — jonbio · 1d ago
-- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/70) — jonbio · 2d ago
+- [feat(tools): add /tools section with attendance calculator](https://git.jonb.io/jblu/jonbio/pulls/71) — jonbio · 2d ago
+- [chore(deps): update patch & minor](https://git.jonb.io/jblu/jonbio/pulls/70) — jonbio · 3d ago
 <!-- prs:end -->
 
 ## Recently completed
 
 <!-- completed:start -->
-- Set up offsite backup to kestrel rustfs · 2d ago
-- Update Komodo on all nodes · 21d ago
+- Set up offsite backup to kestrel rustfs · 3d ago
+- Update Komodo on all nodes · 22d ago
 - Bind tinyauth off core:3000 · 29d ago
 <!-- completed:end -->
 
