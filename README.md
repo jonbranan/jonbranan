@@ -15,23 +15,23 @@
 
 <!-- working-on:start -->
 - [**qbit-maid**](https://git.jonb.io/jblu/qbit-maid) — Qbittorrent cleaner that deletes torrents based on age, categories, domains and tags. · `v3.0.0`
-- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 10h ago
+- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 20h ago
 - [**seafile-backup**](https://git.jonb.io/jblu/seafile-backup) — backup seafile data and mariadb database
 <!-- working-on:end -->
 
 ## Recent activity
 
 <!-- activity:start -->
-- [fix(recipes): add the Discuss on X / View on Gitea links row](https://git.jonb.io/jblu/jonbio/commit/250652bd419ff01f0bfa08b74a6918b86c61ca0f) — jonbio · 2d ago
-- [fix(layout): update link text from "Discuss on Twitter" to "Dis…](https://git.jonb.io/jblu/jonbio/commit/a108ee2807e29a531837f4d8a0b296c83a49b886) — jonbio · 2d ago
+- [fix(recipes): add the Discuss on X / View on Gitea links row](https://git.jonb.io/jblu/jonbio/commit/250652bd419ff01f0bfa08b74a6918b86c61ca0f) — jonbio · 3d ago
+- [fix(layout): update link text from "Discuss on Twitter" to "Dis…](https://git.jonb.io/jblu/jonbio/commit/a108ee2807e29a531837f4d8a0b296c83a49b886) — jonbio · 3d ago
 - [test(tools): allow /tools in the nav route contract](https://git.jonb.io/jblu/jonbio/commit/ef684a00dd99993b30b51435fe49dc6dec872846) — jonbio · 3d ago
 <!-- activity:end -->
 
 ## Recent pull requests
 
 <!-- prs:start -->
-- [chore(deps): lock file maintenance](https://git.jonb.io/jblu/jonbio/pulls/73) — jonbio · 10h ago
-- [fix(recipes): add the Discuss on X / View on Gitea links row](https://git.jonb.io/jblu/jonbio/pulls/72) — jonbio · 2d ago
+- [chore(deps): lock file maintenance](https://git.jonb.io/jblu/jonbio/pulls/73) — jonbio · 20h ago
+- [fix(recipes): add the Discuss on X / View on Gitea links row](https://git.jonb.io/jblu/jonbio/pulls/72) — jonbio · 3d ago
 - [feat(tools): add /tools section with attendance calculator](https://git.jonb.io/jblu/jonbio/pulls/71) — jonbio · 3d ago
 <!-- prs:end -->
 
