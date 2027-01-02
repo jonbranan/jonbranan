@@ -15,7 +15,7 @@
 
 <!-- working-on:start -->
 - [**qbit-maid**](https://git.jonb.io/jblu/qbit-maid) — Qbittorrent cleaner that deletes torrents based on age, categories, domains and tags. · `v3.0.0`
-- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 20h ago
+- [**jonbio**](https://git.jonb.io/jblu/jonbio) — TypeScript · updated 1d ago
 - [**seafile-backup**](https://git.jonb.io/jblu/seafile-backup) — backup seafile data and mariadb database
 <!-- working-on:end -->
 
@@ -30,7 +30,7 @@
 ## Recent pull requests
 
 <!-- prs:start -->
-- [chore(deps): lock file maintenance](https://git.jonb.io/jblu/jonbio/pulls/73) — jonbio · 20h ago
+- [chore(deps): lock file maintenance](https://git.jonb.io/jblu/jonbio/pulls/73) — jonbio · 1d ago
 - [fix(recipes): add the Discuss on X / View on Gitea links row](https://git.jonb.io/jblu/jonbio/pulls/72) — jonbio · 3d ago
 - [feat(tools): add /tools section with attendance calculator](https://git.jonb.io/jblu/jonbio/pulls/71) — jonbio · 3d ago
 <!-- prs:end -->
